@@ -1,0 +1,13 @@
+h1{
+    text-align: center;
+    background-color: rgb(156, 199, 163);
+}
+.class1{
+    text-align: center;
+    border: 1px solid;
+    padding-top: 30px;
+    width: 30%;   
+    margin: auto;
+    margin-top: 170px;
+    background-color: color-mix(in oklch longer hue, color percentage, color percentage);
+}
